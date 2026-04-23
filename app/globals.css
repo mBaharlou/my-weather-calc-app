@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+input,
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background: rgba(14, 165, 233, 0.24);
+}
+
+.location-input {
+  caret-color: currentColor;
+}
+
+.location-input::placeholder {
+  opacity: 1;
+}
+
+.location-input-dark {
+  color-scheme: dark;
+}
+
+.location-input-dark:-webkit-autofill,
+.location-input-dark:-webkit-autofill:hover,
+.location-input-dark:-webkit-autofill:focus {
+  -webkit-text-fill-color: #f8fafc;
+  -webkit-box-shadow: 0 0 0 1000px rgba(2, 6, 23, 0.6) inset;
+  box-shadow: 0 0 0 1000px rgba(2, 6, 23, 0.6) inset;
+  caret-color: #f8fafc;
+  transition: background-color 9999s ease-in-out 0s;
+}
+
+.location-input-light:-webkit-autofill,
+.location-input-light:-webkit-autofill:hover,
+.location-input-light:-webkit-autofill:focus {
+  -webkit-text-fill-color: #020617;
+  -webkit-box-shadow: 0 0 0 1000px rgba(255, 255, 255, 0.82) inset;
+  box-shadow: 0 0 0 1000px rgba(255, 255, 255, 0.82) inset;
+  caret-color: #020617;
+  transition: background-color 9999s ease-in-out 0s;
+}
+
+.weather-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(148, 163, 184, 0.5) transparent;
+}
+
+.weather-scrollbar::-webkit-scrollbar {
+  height: 8px;
+}
+
+.weather-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.weather-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.45);
+  border-radius: 999px;
+}
